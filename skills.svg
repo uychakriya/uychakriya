@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 482" width="1000" height="482" role="img" aria-label="Tech stack: Backend: Java, Spring Boot, Spring Security, MyBatis, JPA/Hibernate; Microservices: REST API, JWT, OAuth2, Keycloak, API Gateway, Event-driven; Frontend: Next.js, React, JavaScript, Tailwind CSS, HTML, CSS, Bootstrap; iOS: Swift, SwiftUI, MVVM; Database: PostgreSQL, SQLite; AI Engineering: Python, Ollama, Hugging Face, LangChain, LlamaIndex, RAG; Design &amp; Tools: Figma, FigJam, Design Systems, IntelliJ IDEA, Claude Code, GitHub">
+<rect x="1" y="1" width="998" height="480" rx="18" fill="#0d1b2a" stroke="#1e3a5f" stroke-width="2"/>
+<text x="28" y="49" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">Backend</text>
+<rect x="250" y="26" width="65" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="282.5" y="48" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Java</text>
+<rect x="325" y="26" width="126" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="388.0" y="48" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Spring Boot</text>
+<rect x="461" y="26" width="162" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="542.0" y="48" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Spring Security</text>
+<rect x="633" y="26" width="91" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="678.5" y="48" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">MyBatis</text>
+<rect x="734" y="26" width="144" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="806.0" y="48" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">JPA/Hibernate</text>
+<line x1="24" y1="76" x2="976" y2="76" stroke="#1e3a5f"/>
+<text x="28" y="115" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">Microservices</text>
+<rect x="250" y="92" width="100" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="300.0" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">REST API</text>
+<rect x="360" y="92" width="56" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="388.0" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">JWT</text>
+<rect x="426" y="92" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="467.0" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">OAuth2</text>
+<rect x="518" y="92" width="100" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="568.0" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Keycloak</text>
+<rect x="628" y="92" width="126" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="691.0" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">API Gateway</text>
+<rect x="764" y="92" width="135" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="831.5" y="114" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Event-driven</text>
+<line x1="24" y1="142" x2="976" y2="142" stroke="#1e3a5f"/>
+<text x="28" y="181" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">Frontend</text>
+<rect x="250" y="158" width="91" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="295.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Next.js</text>
+<rect x="351" y="158" width="74" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="388.0" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">React</text>
+<rect x="435" y="158" width="118" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="494.0" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">JavaScript</text>
+<rect x="563" y="158" width="135" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="630.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Tailwind CSS</text>
+<rect x="708" y="158" width="65" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="740.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">HTML</text>
+<rect x="783" y="158" width="56" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="811.0" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">CSS</text>
+<rect x="849" y="158" width="109" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="903.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Bootstrap</text>
+<line x1="24" y1="208" x2="976" y2="208" stroke="#1e3a5f"/>
+<text x="28" y="247" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">iOS</text>
+<rect x="250" y="224" width="74" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="287.0" y="246" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Swift</text>
+<rect x="334" y="224" width="91" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="379.5" y="246" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">SwiftUI</text>
+<rect x="435" y="224" width="65" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="467.5" y="246" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">MVVM</text>
+<line x1="24" y1="274" x2="976" y2="274" stroke="#1e3a5f"/>
+<text x="28" y="313" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">Database</text>
+<rect x="250" y="290" width="118" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="309.0" y="312" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">PostgreSQL</text>
+<rect x="378" y="290" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="419.0" y="312" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">SQLite</text>
+<line x1="24" y1="340" x2="976" y2="340" stroke="#1e3a5f"/>
+<text x="28" y="373" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">AI Engineering</text>
+<text x="28" y="393" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#60A5FA">learning</text>
+<rect x="250" y="356" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="291.0" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Python</text>
+<rect x="342" y="356" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="383.0" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Ollama</text>
+<rect x="434" y="356" width="135" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="501.5" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Hugging Face</text>
+<rect x="579" y="356" width="109" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="633.5" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">LangChain</text>
+<rect x="698" y="356" width="118" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="757.0" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">LlamaIndex</text>
+<rect x="826" y="356" width="56" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="854.0" y="378" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">RAG</text>
+<line x1="24" y1="406" x2="976" y2="406" stroke="#1e3a5f"/>
+<text x="28" y="445" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#e2e8f0">Design &amp; Tools</text>
+<rect x="250" y="422" width="74" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="287.0" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Figma</text>
+<rect x="334" y="422" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="375.0" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">FigJam</text>
+<rect x="426" y="422" width="153" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="502.5" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Design Systems</text>
+<rect x="589" y="422" width="144" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="661.0" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">IntelliJ IDEA</text>
+<rect x="743" y="422" width="126" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="806.0" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">Claude Code</text>
+<rect x="879" y="422" width="82" height="34" rx="17" fill="#13294a" stroke="#38BDF8" stroke-opacity="0.45"/>
+<text x="920.0" y="444" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#BFDBFE">GitHub</text>
+</svg>

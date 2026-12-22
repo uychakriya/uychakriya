@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.6 0 587.2 566" width="587.2" height="566" role="img" aria-label="const chakriya = { role: &quot;Junior Software Developer&quot;, location: &quot;Phnom Penh, Cambodia 🇰🇭&quot;, openTo: &quot;Software Developer roles&quot;, education: [ &quot;B.Sc. IT, National University of Management&quot;, &quot;KSHRD basic + advanced courses, 2026&quot; ], learning: [&quot;AI engineering&quot;, &quot;Local LLMs&quot;, &quot;RAG&quot;], tech: { backend: [&quot;Java&quot;, &quot;Spring Boot&quot;, &quot;MyBatis&quot;], frontend: [&quot;Next.js&quot;, &quot;React&quot;, &quot;Tailwind&quot;], mobile: [&quot;SwiftUI&quot;, &quot;Flutter&quot;], database: [&quot;PostgreSQL&quot;, &quot;SQLite&quot;], design: [&quot;Figma&quot;] } };">
+<style>text{font:16px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}</style>
+<defs>
+<radialGradient id="glow" cx="1" cy="0" r=".8"><stop offset="0" stop-color="#ebe4ff"/><stop offset="1" stop-color="#fbfbfe"/></radialGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#8a3a62"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="578" height="564" rx="16" fill="url(#glow)" stroke="url(#edge)" stroke-width="1.6"/>
+<circle cx="28" cy="23" r="6.5" fill="#ed6a5e"/><circle cx="49" cy="23" r="6.5" fill="#f5bf4f"/><circle cx="70" cy="23" r="6.5" fill="#61c554"/>
+<path d="M2,45H578" stroke="#24292f" stroke-opacity=".12"/>
+<text x="28.0" y="76.0" fill="#c2257a" textLength="48.2">const</text>
+<text x="85.8" y="76.0" fill="#0b7285" textLength="77.1">chakriya</text>
+<text x="172.5" y="76.0" fill="#24292f" textLength="9.6">=</text>
+<text x="191.7" y="76.0" fill="#24292f" textLength="9.6">{</text>
+<text x="47.3" y="100.3" fill="#6941c6" textLength="38.5">role</text>
+<text x="85.8" y="100.3" fill="#24292f" textLength="9.6">:</text>
+<text x="105.1" y="100.3" fill="#137a45" textLength="260.1">"Junior Software Developer"</text>
+<text x="365.1" y="100.3" fill="#24292f" textLength="9.6">,</text>
+<text x="47.3" y="124.6" fill="#6941c6" textLength="77.1">location</text>
+<text x="124.3" y="124.6" fill="#24292f" textLength="9.6">:</text>
+<text x="143.6" y="124.6" fill="#137a45">"Phnom Penh, Cambodia 🇰🇭"</text>
+<text x="384.4" y="124.6" fill="#24292f" textLength="9.6">,</text>
+<text x="47.3" y="148.9" fill="#6941c6" textLength="57.8">openTo</text>
+<text x="105.1" y="148.9" fill="#24292f" textLength="9.6">:</text>
+<text x="124.3" y="148.9" fill="#137a45" textLength="250.4">"Software Developer roles"</text>
+<text x="374.8" y="148.9" fill="#24292f" textLength="9.6">,</text>
+<text x="47.3" y="197.6" fill="#6941c6" textLength="86.7">education</text>
+<text x="134.0" y="197.6" fill="#24292f" textLength="9.6">:</text>
+<text x="153.2" y="197.6" fill="#24292f" textLength="9.6">[</text>
+<text x="66.5" y="221.9" fill="#137a45" textLength="433.4">"B.Sc. IT, National University of Management"</text>
+<text x="500.0" y="221.9" fill="#24292f" textLength="9.6">,</text>
+<text x="66.5" y="246.2" fill="#137a45" textLength="366.0">"KSHRD basic + advanced courses, 2026"</text>
+<text x="47.3" y="270.5" fill="#24292f" textLength="19.3">],</text>
+<text x="47.3" y="319.2" fill="#6941c6" textLength="77.1">learning</text>
+<text x="124.3" y="319.2" fill="#24292f" textLength="9.6">:</text>
+<text x="143.6" y="319.2" fill="#24292f" textLength="9.6">[</text>
+<text x="153.2" y="319.2" fill="#137a45" textLength="154.1">"AI engineering"</text>
+<text x="307.3" y="319.2" fill="#24292f" textLength="9.6">,</text>
+<text x="326.6" y="319.2" fill="#137a45" textLength="115.6">"Local LLMs"</text>
+<text x="442.2" y="319.2" fill="#24292f" textLength="9.6">,</text>
+<text x="461.4" y="319.2" fill="#137a45" textLength="48.2">"RAG"</text>
+<text x="509.6" y="319.2" fill="#24292f" textLength="19.3">],</text>
+<text x="47.3" y="367.8" fill="#6941c6" textLength="38.5">tech</text>
+<text x="85.8" y="367.8" fill="#24292f" textLength="9.6">:</text>
+<text x="105.1" y="367.8" fill="#24292f" textLength="9.6">{</text>
+<text x="66.5" y="392.1" fill="#6941c6" textLength="67.4">backend</text>
+<text x="134.0" y="392.1" fill="#24292f" textLength="9.6">:</text>
+<text x="153.2" y="392.1" fill="#24292f" textLength="9.6">[</text>
+<text x="162.8" y="392.1" fill="#137a45" textLength="57.8">"Java"</text>
+<text x="220.6" y="392.1" fill="#24292f" textLength="9.6">,</text>
+<text x="239.9" y="392.1" fill="#137a45" textLength="125.2">"Spring Boot"</text>
+<text x="365.1" y="392.1" fill="#24292f" textLength="9.6">,</text>
+<text x="384.4" y="392.1" fill="#137a45" textLength="86.7">"MyBatis"</text>
+<text x="471.1" y="392.1" fill="#24292f" textLength="19.3">],</text>
+<text x="66.5" y="416.4" fill="#6941c6" textLength="77.1">frontend</text>
+<text x="143.6" y="416.4" fill="#24292f" textLength="9.6">:</text>
+<text x="162.8" y="416.4" fill="#24292f" textLength="9.6">[</text>
+<text x="172.5" y="416.4" fill="#137a45" textLength="86.7">"Next.js"</text>
+<text x="259.2" y="416.4" fill="#24292f" textLength="9.6">,</text>
+<text x="278.4" y="416.4" fill="#137a45" textLength="67.4">"React"</text>
+<text x="345.9" y="416.4" fill="#24292f" textLength="9.6">,</text>
+<text x="365.1" y="416.4" fill="#137a45" textLength="96.3">"Tailwind"</text>
+<text x="461.4" y="416.4" fill="#24292f" textLength="19.3">],</text>
+<text x="66.5" y="440.7" fill="#6941c6" textLength="57.8">mobile</text>
+<text x="124.3" y="440.7" fill="#24292f" textLength="9.6">:</text>
+<text x="143.6" y="440.7" fill="#24292f" textLength="9.6">[</text>
+<text x="153.2" y="440.7" fill="#137a45" textLength="86.7">"SwiftUI"</text>
+<text x="239.9" y="440.7" fill="#24292f" textLength="9.6">,</text>
+<text x="259.2" y="440.7" fill="#137a45" textLength="86.7">"Flutter"</text>
+<text x="345.9" y="440.7" fill="#24292f" textLength="19.3">],</text>
+<text x="66.5" y="465.1" fill="#6941c6" textLength="77.1">database</text>
+<text x="143.6" y="465.1" fill="#24292f" textLength="9.6">:</text>
+<text x="162.8" y="465.1" fill="#24292f" textLength="9.6">[</text>
+<text x="172.5" y="465.1" fill="#137a45" textLength="115.6">"PostgreSQL"</text>
+<text x="288.1" y="465.1" fill="#24292f" textLength="9.6">,</text>
+<text x="307.3" y="465.1" fill="#137a45" textLength="77.1">"SQLite"</text>
+<text x="384.4" y="465.1" fill="#24292f" textLength="19.3">],</text>
+<text x="66.5" y="489.4" fill="#6941c6" textLength="57.8">design</text>
+<text x="124.3" y="489.4" fill="#24292f" textLength="9.6">:</text>
+<text x="143.6" y="489.4" fill="#24292f" textLength="9.6">[</text>
+<text x="153.2" y="489.4" fill="#137a45" textLength="67.4">"Figma"</text>
+<text x="220.6" y="489.4" fill="#24292f" textLength="9.6">]</text>
+<text x="47.3" y="513.7" fill="#24292f" textLength="9.6">}</text>
+<text x="28.0" y="538.0" fill="#24292f" textLength="19.3">};</text>
+</svg>

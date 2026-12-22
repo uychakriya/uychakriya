@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" height="48" role="img" aria-label="Gmail">
+<style>
+.in{animation:in .6s 0.36s cubic-bezier(.2,.8,.2,1) backwards}.shine{animation:shine 7s 2.05s ease-in-out infinite backwards}.arrow{animation:arrow 7s 2.05s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes shine{0%{transform:translateX(-70px)}22%,100%{transform:translateX(224px)}}
+@keyframes arrow{0%,10%,30%,100%{transform:none}20%{transform:translate(2px,-2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="s"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="184" height="48" rx="12"/></clipPath></defs>
+<g class="in"><g clip-path="url(#c)"><rect width="184" height="48" fill="#141c3a"/>
+<rect x="8" y="8" width="32" height="32" rx="8" fill="#d14836"/><path transform="translate(16 16) scale(.6667)" fill="#fff" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+<text x="52" y="29.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#fff">Gmail</text>
+<path class="arrow" d="M157 28l8-8M158.500 20H165v6.500" fill="none" stroke="#f3c677" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="shine"><path d="M14 0H54L40 48H0Z" fill="url(#s)"/></g></g>
+<rect x=".5" y=".5" width="183" height="47" rx="11.5" fill="none" stroke="#2c3761"/></g>
+</svg>

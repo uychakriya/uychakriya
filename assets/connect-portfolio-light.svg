@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" width="184" height="48" role="img" aria-label="Portfolio">
+<style>
+.in{animation:in .6s 0.00s cubic-bezier(.2,.8,.2,1) backwards}.shine{animation:shine 7s 1.00s ease-in-out infinite backwards}.arrow{animation:arrow 7s 1.00s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes shine{0%{transform:translateX(-70px)}22%,100%{transform:translateX(224px)}}
+@keyframes arrow{0%,10%,30%,100%{transform:none}20%{transform:translate(2px,-2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="s"><stop stop-color="#4a62ae" stop-opacity="0"/><stop offset=".5" stop-color="#4a62ae" stop-opacity=".16"/><stop offset="1" stop-color="#4a62ae" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="184" height="48" rx="12"/></clipPath></defs>
+<g class="in"><g clip-path="url(#c)"><rect width="184" height="48" fill="#f3f6fe"/>
+<rect x="8" y="8" width="32" height="32" rx="8" fill="#4a62ae"/><path transform="translate(16 16) scale(.6667)" fill="#fff" d="m12 1.608 12 20.784H0Z"/>
+<text x="52" y="29.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#1b2550">Portfolio</text>
+<path class="arrow" d="M157 28l8-8M158.500 20H165v6.500" fill="none" stroke="#a8650a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="shine"><path d="M14 0H54L40 48H0Z" fill="url(#s)"/></g></g>
+<rect x=".5" y=".5" width="183" height="47" rx="11.5" fill="none" stroke="#cbd6ef"/></g>
+</svg>
